@@ -61,7 +61,7 @@ html.dark-mode .exp-toggle summary:hover{background:#D4AF62;color:#0A1626}
 .about-text{display:flex;flex-direction:column;gap:0}
 .about-photo-col{display:flex}
 .about-portrait{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:10px;border:1px solid var(--border);display:block}
-@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:0}.about-photo-col{order:1;padding:0 0 1.5rem}.about-portrait{width:100%;height:200px;object-fit:cover;object-position:center 15%;border-radius:8px}.about-text{order:2}}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:0}.about-photo-col{order:0;padding:0 0 1.25rem}.about-portrait{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center 15%;border-radius:8px}.about-text{order:1}}
 /* Performance: skip rendering work for below-the-fold sections until they are near the viewport */
 #certifications,#education,#skills,#volunteering{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #education{contain-intrinsic-size:auto 600px}
