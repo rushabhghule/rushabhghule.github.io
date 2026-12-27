@@ -89,7 +89,7 @@ html.dark-mode .contact-submit-btn:hover{background:#E2C27E}
 .contact-submit-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.5;flex-shrink:0}
 .contact-reply-note{font-size:0.82rem;color:var(--text-lighter);text-align:center;margin-top:0.5rem}
 html.dark-mode .contact-reply-note{color:#9C968B}
-@media(max-width:768px){.contact-form-row{grid-template-columns:1fr}.cert-verify-row{gap:0.75rem}}
+@media(max-width:768px){.contact-form-row{grid-template-columns:1fr}.cert-verify-row{gap:0.75rem;flex-direction:column;align-items:flex-start}.cert-cloudlex-tag{margin-left:0}}
 /* Performance: skip rendering work for below-the-fold sections until they are near the viewport */
 #certifications,#education,#skills,#volunteering{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #education{contain-intrinsic-size:auto 600px}
@@ -166,7 +166,7 @@ html.dark-mode .contact-reply-note{color:#9C968B}
                     <p class="subtitle">MBA candidate who has worked in stockrooms, coordinated field teams, mapped workflows, and grown a Pinterest audience to 1.2M+ views.</p>
                     <p class="description">Different settings, same habit: understand the system, find the gap, then fix it with data, process or the right tool.</p>
                     <div class="cta-buttons">
-                        <a href="mailto:rushabhg893@gmail.com?subject=Portfolio%20Enquiry" class="cta-button primary" data-track="contact_email">Get in touch</a>
+                        <a href="#contact" class="cta-button primary" data-track="contact_scroll">Get in touch</a>
                         <a href="#projects" class="cta-button secondary">See projects</a>
                         <a href="rushabh-ghule-resume.pdf" download class="cta-button tertiary" aria-label="Download resume PDF" data-track="file_download_resume">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
