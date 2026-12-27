@@ -62,14 +62,9 @@ html.dark-mode .exp-toggle summary:hover{background:#D4AF62;color:#0A1626}
 .about-photo-col{display:flex}
 .about-portrait{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:10px;border:1px solid var(--border);display:block}
 @media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:0}.about-photo-col{order:0;padding:0 0 1.25rem}.about-portrait{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center 15%;border-radius:8px}.about-text{order:1}}
-/* Featured certification card — gold border only, structure unchanged */
-.certification-item.cert-featured{border:1.5px solid #C9A45C;border-left:4px solid #C9A45C}
-html.dark-mode .certification-item.cert-featured{border:1.5px solid #D4AF62;border-left:4px solid #D4AF62}
-.certification-item.cert-featured:hover{box-shadow:0 6px 18px rgba(201,164,92,0.22);transform:translateX(4px)}
-html.dark-mode .certification-item.cert-featured:hover{box-shadow:0 6px 18px rgba(212,175,98,0.28)}
-/* Using at CloudLex tag — inline, no background, green dot */
-.cert-verify-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:0.85rem}
-.cert-cloudlex-tag{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.85rem;font-weight:600;color:var(--text-lighter)}
+/* Using at CloudLex tag — right-aligned on desktop */
+.cert-verify-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:0.85rem}
+.cert-cloudlex-tag{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.85rem;font-weight:600;color:var(--text-lighter);margin-left:auto}
 html.dark-mode .cert-cloudlex-tag{color:#9C968B}
 .cert-cloudlex-dot{width:7px;height:7px;border-radius:50%;background:#22C55E;flex-shrink:0}
 html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
@@ -85,7 +80,8 @@ html.dark-mode .contact-form-group input,html.dark-mode .contact-form-group sele
 .contact-form-group input:focus,.contact-form-group select:focus,.contact-form-group textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,164,92,0.12)}
 html.dark-mode .contact-form-group input:focus,html.dark-mode .contact-form-group select:focus,html.dark-mode .contact-form-group textarea:focus{border-color:#D4AF62;box-shadow:0 0 0 3px rgba(212,175,98,0.12)}
 .contact-form-group select{cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%238A6623' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem}
-html.dark-mode .contact-form-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23D4AF62' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+html.dark-mode .contact-form-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23D4AF62' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-color:#0F1E33}
+html.dark-mode .contact-form-group select option{background:#0F1E33;color:#F4EFE6}
 .contact-form-group textarea{resize:vertical;min-height:140px;line-height:1.6}
 .contact-submit-btn{display:flex;align-items:center;justify-content:center;gap:0.6rem;padding:0.9rem 2rem;background:var(--primary);color:#FAF7F0;border:none;border-radius:7px;font-family:var(--font-body);font-weight:600;font-size:0.95rem;cursor:pointer;transition:background 0.25s ease,transform 0.25s ease;width:100%}
 .contact-submit-btn:hover{background:#1A3350;transform:translateY(-1px)}
