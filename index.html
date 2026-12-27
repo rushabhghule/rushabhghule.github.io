@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rushabh Ghule | MBA Candidate, Pune">
     <meta name="twitter:description" content="MBA candidate in Pune. Growth, content and performance marketing. Grew a photography account to 1.2M+ monthly views organically.">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Rushabh Ghule", "url": "https://rushabhghule.github.io/", "image": "https://rushabhghule.github.io/og-image.png", "jobTitle": "MBA Candidate (Operations)", "description": "Rushabh Ghule — MBA (Operations) candidate at Neville Wadia Institute of Management Studies and Research, Pune. Hands-on experience in inventory management, field operations, process mapping and digital content. Grew a photography Pinterest account to 1.2M+ monthly views organically.", "email": "rushabhg893@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Savitribai Phule Pune University"}], "affiliation": {"@type": "CollegeOrUniversity", "name": "Neville Wadia Institute of Management Studies and Research"}, "knowsAbout": ["Inventory management", "Warehouse operations", "Process optimization", "SOP development", "Root cause analysis", "Data analysis", "Excel and Google Sheets", "Pinterest SEO", "Organic content growth", "Digital marketing", "AI tools and prompt engineering", "Google Analytics 4"], "sameAs": ["https://www.linkedin.com/in/rushabhghule", "https://github.com/rushabhghule", "https://www.pinterest.com/rogersg17/"]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Rushabh Ghule", "url": "https://rushabhghule.github.io/", "image": "https://rushabhghule.github.io/rushabh-ghule-portrait-square.jpg", "jobTitle": "MBA Candidate (Operations)", "description": "Rushabh Ghule — MBA (Operations) candidate at Neville Wadia Institute of Management Studies and Research, Pune. Hands-on experience in inventory management, field operations, process mapping and digital content. Grew a photography Pinterest account to 1.2M+ monthly views organically.", "email": "rushabhg893@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Savitribai Phule Pune University"}], "affiliation": {"@type": "CollegeOrUniversity", "name": "Neville Wadia Institute of Management Studies and Research"}, "knowsAbout": ["Inventory management", "Warehouse operations", "Process optimization", "SOP development", "Root cause analysis", "Data analysis", "Excel and Google Sheets", "Pinterest SEO", "Organic content growth", "Digital marketing", "AI tools and prompt engineering", "Google Analytics 4"], "sameAs": ["https://www.linkedin.com/in/rushabhghule", "https://github.com/rushabhghule", "https://www.pinterest.com/rogersg17/"]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -56,6 +56,12 @@ html.dark-mode .exp-toggle summary{color:#D4AF62;border-color:#D4AF62}
 html.dark-mode .exp-toggle summary:hover{background:#D4AF62;color:#0A1626}
 .exp-toggle .highlights{margin-top:0.75rem}
 @media (prefers-reduced-motion:reduce){.exp-toggle summary::after{transition:none}}
+/* About Me photo grid */
+.about-grid{display:grid;grid-template-columns:1fr 200px;gap:28px;align-items:stretch}
+.about-text{display:flex;flex-direction:column;gap:0}
+.about-photo-col{display:flex}
+.about-portrait{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:10px;border:1px solid var(--border);display:block}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:0}.about-photo-col{order:1;padding:0 0 1.5rem}.about-portrait{width:100%;height:200px;object-fit:cover;object-position:center 15%;border-radius:8px}.about-text{order:2}}
 /* Performance: skip rendering work for below-the-fold sections until they are near the viewport */
 #certifications,#education,#skills,#volunteering{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #education{contain-intrinsic-size:auto 600px}
@@ -169,14 +175,14 @@ html.dark-mode .exp-toggle summary:hover{background:#D4AF62;color:#0A1626}
         <!-- ABOUT SECTION -->
         <section id="about" class="highlight reveal">
             <h2>About Me</h2>
-            <div class="description">
-                <p>I’m an MBA candidate at Neville Wadia Institute of Management Studies and Research, Pune, currently interning in marketing analytics at CloudLex. My experience spans stockrooms, field operations, process mapping, and digital content.</p>
-            </div>
-            <div class="description">
-                <p>That habit is curiosity about how things work. Whether it’s a 5-stage engineering workflow or a 469-page website, I like to understand the system, find where it stalls, and fix it with data, process or the right tool.</p>
-            </div>
-            <div class="description">
-                <p>Right now my MBA is giving that thread a name: operations and marketing analytics, applied to the same problem from two angles.</p>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="description">I’m an MBA candidate at Neville Wadia Institute of Management Studies and Research, Pune, currently interning in marketing analytics at CloudLex. My experience spans stockrooms, field operations, process mapping, and digital content.</p>
+                    <p class="description">That habit is curiosity about how things work. Whether it’s a 5-stage engineering workflow or a 469-page website, I like to understand the system, find where it stalls, and fix it with data, process or the right tool.</p>
+                </div>
+                <div class="about-photo-col">
+                    <img src="rushabh-ghule-portrait-square.jpg" alt="Rushabh Ghule" class="about-portrait" width="400" height="400">
+                </div>
             </div>
         </section>
 
