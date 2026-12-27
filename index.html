@@ -67,11 +67,34 @@ html.dark-mode .exp-toggle summary:hover{background:#D4AF62;color:#0A1626}
 html.dark-mode .certification-item.cert-featured{border:1.5px solid #D4AF62;border-left:4px solid #D4AF62}
 .certification-item.cert-featured:hover{box-shadow:0 6px 18px rgba(201,164,92,0.22);transform:translateX(4px)}
 html.dark-mode .certification-item.cert-featured:hover{box-shadow:0 6px 18px rgba(212,175,98,0.28)}
-/* Using at CloudLex tag — gold bg, green dot */
-.cert-cloudlex-tag{display:inline-flex;align-items:center;gap:0.4rem;margin-top:0.75rem;padding:0.3rem 0.75rem;background:#FDF5E4;border:1px solid #E8D5A3;border-radius:999px;font-size:0.8rem;font-weight:600;color:#7A5A1E}
-html.dark-mode .cert-cloudlex-tag{background:rgba(201,164,92,0.1);border-color:rgba(201,164,92,0.35);color:#D4AF62}
+/* Using at CloudLex tag — inline, no background, green dot */
+.cert-verify-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:0.85rem}
+.cert-cloudlex-tag{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.85rem;font-weight:600;color:var(--text-lighter)}
+html.dark-mode .cert-cloudlex-tag{color:#9C968B}
 .cert-cloudlex-dot{width:7px;height:7px;border-radius:50%;background:#22C55E;flex-shrink:0}
 html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
+/* Contact form section */
+.contact-form-grid{display:flex;flex-direction:column;gap:1.25rem}
+.contact-form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.contact-form-group{display:flex;flex-direction:column;gap:0.4rem}
+.contact-form-group label{font-size:0.85rem;font-weight:600;color:var(--primary)}
+html.dark-mode .contact-form-group label{color:#F4EFE6}
+.contact-required{color:#C9A45C;margin-left:2px}
+.contact-form-group input,.contact-form-group select,.contact-form-group textarea{font-family:var(--font-body);font-size:0.9rem;padding:0.75rem 1rem;border:1.5px solid var(--border);border-radius:7px;background:var(--bg);color:var(--text-dark);transition:border-color 0.2s ease,box-shadow 0.2s ease;outline:none;width:100%}
+html.dark-mode .contact-form-group input,html.dark-mode .contact-form-group select,html.dark-mode .contact-form-group textarea{background:#0F1E33;border-color:#26384F;color:#F4EFE6}
+.contact-form-group input:focus,.contact-form-group select:focus,.contact-form-group textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,164,92,0.12)}
+html.dark-mode .contact-form-group input:focus,html.dark-mode .contact-form-group select:focus,html.dark-mode .contact-form-group textarea:focus{border-color:#D4AF62;box-shadow:0 0 0 3px rgba(212,175,98,0.12)}
+.contact-form-group select{cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%238A6623' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem}
+html.dark-mode .contact-form-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23D4AF62' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.contact-form-group textarea{resize:vertical;min-height:140px;line-height:1.6}
+.contact-submit-btn{display:flex;align-items:center;justify-content:center;gap:0.6rem;padding:0.9rem 2rem;background:var(--primary);color:#FAF7F0;border:none;border-radius:7px;font-family:var(--font-body);font-weight:600;font-size:0.95rem;cursor:pointer;transition:background 0.25s ease,transform 0.25s ease;width:100%}
+.contact-submit-btn:hover{background:#1A3350;transform:translateY(-1px)}
+html.dark-mode .contact-submit-btn{background:#D4AF62;color:#0A1626}
+html.dark-mode .contact-submit-btn:hover{background:#E2C27E}
+.contact-submit-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.5;flex-shrink:0}
+.contact-reply-note{font-size:0.82rem;color:var(--text-lighter);text-align:center;margin-top:0.5rem}
+html.dark-mode .contact-reply-note{color:#9C968B}
+@media(max-width:768px){.contact-form-row{grid-template-columns:1fr}.cert-verify-row{gap:0.75rem}}
 /* Performance: skip rendering work for below-the-fold sections until they are near the viewport */
 #certifications,#education,#skills,#volunteering{content-visibility:auto;contain-intrinsic-size:auto 900px}
 #education{contain-intrinsic-size:auto 600px}
@@ -97,6 +120,7 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                     <li><a href="#education">Education</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#volunteering">Leadership</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
                 <a href="rushabh-ghule-resume.pdf" download class="resume-button" aria-label="Download resume PDF" data-track="file_download_resume">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -399,8 +423,7 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                     <div class="cert-meta">Issued Aug 2026 · Expires Aug 2027</div>
                     <div class="cert-coverage">Coverage: Website traffic analysis, conversion tracking, audience segmentation, event measurement, and data-driven insights for optimization</div>
                     <div class="cert-id">Credential ID: 190917382</div>
-                    <a href="https://skillshop.credential.net/670fdec7-8700-4509-9905-8b95c60f8353" target="_blank" rel="noopener" class="cert-verify" aria-label="Verify Google Analytics Certification credential">Verify Credential</a>
-                    <div class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</div>
+                    <div class="cert-verify-row"><a href="https://skillshop.credential.net/670fdec7-8700-4509-9905-8b95c60f8353" target="_blank" rel="noopener" class="cert-verify" style="margin-top:0" aria-label="Verify Google Analytics Certification credential">Verify Credential</a><span class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</span></div>
                 </div>
 
                 <div class="certification-item cert-featured">
@@ -409,8 +432,7 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                     <div class="cert-meta">Issued Aug 2026</div>
                     <div class="cert-coverage">Coverage: Core data concepts, data collection methods, data quality, analysis fundamentals, and best practices for working with structured data</div>
                     <div class="cert-id">Credential ID: c0be871b-80a5-4cdf-ba5a-e73fa3dd1c9c</div>
-                    <a href="https://www.credly.com/earner/earned/badge/c0be871b-80a5-4cdf-ba5a-e73fa3dd1c9c" target="_blank" rel="noopener" class="cert-verify" aria-label="Verify Data Fundamentals credential">Verify Credential</a>
-                    <div class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</div>
+                    <div class="cert-verify-row"><a href="https://www.credly.com/earner/earned/badge/c0be871b-80a5-4cdf-ba5a-e73fa3dd1c9c" target="_blank" rel="noopener" class="cert-verify" style="margin-top:0" aria-label="Verify Data Fundamentals credential">Verify Credential</a><span class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</span></div>
                 </div>
             </div>
 
@@ -423,8 +445,7 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                     <div class="cert-meta">Issued Nov 2026</div>
                     <div class="cert-coverage">Coverage: Answer engine optimisation principles, structuring content for AI-powered search, featured snippets, entity-based SEO, and optimising for zero-click and conversational search</div>
                     <div class="cert-id">Credential ID: 3m84y2yv</div>
-                    <a href="https://app-na2.hubspot.com/academy/achievements/3m84y2yv/en/1/rushabh-ghule/aeo-fundamentals" target="_blank" rel="noopener" class="cert-verify" aria-label="Verify AEO Fundamentals credential">Verify Credential</a>
-                    <div class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</div>
+                    <div class="cert-verify-row"><a href="https://app-na2.hubspot.com/academy/achievements/3m84y2yv/en/1/rushabh-ghule/aeo-fundamentals" target="_blank" rel="noopener" class="cert-verify" style="margin-top:0" aria-label="Verify AEO Fundamentals credential">Verify Credential</a><span class="cert-cloudlex-tag"><span class="cert-cloudlex-dot"></span>Using at CloudLex</span></div>
                 </div>
 
                 <div class="certification-item">
@@ -625,6 +646,47 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                 </div>
             </div>
         </section>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="highlight reveal">
+            <h2>Get in Touch</h2>
+            <p class="description">Have an opportunity, a question, or just want to connect? I read every message.</p>
+            <form class="contact-form-grid" action="https://formspree.io/f/rushabhg893" method="POST">
+                <div class="contact-form-row">
+                    <div class="contact-form-group">
+                        <label for="cf-name">Name</label>
+                        <input id="cf-name" type="text" name="name" placeholder="Your full name" autocomplete="name">
+                    </div>
+                    <div class="contact-form-group">
+                        <label for="cf-email">Email <span class="contact-required">*</span></label>
+                        <input id="cf-email" type="email" name="email" placeholder="your@email.com" required autocomplete="email">
+                    </div>
+                </div>
+                <div class="contact-form-group">
+                    <label for="cf-subject">Subject <span class="contact-required">*</span></label>
+                    <select id="cf-subject" name="subject" required>
+                        <option value="" disabled selected>Select a subject</option>
+                        <option>Internship opportunity</option>
+                        <option>Freelance</option>
+                        <option>Collaboration</option>
+                        <option>Just saying hi</option>
+                        <option>Feedback on portfolio</option>
+                        <option>Campus / Academic</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="contact-form-group">
+                    <label for="cf-message">Message</label>
+                    <textarea id="cf-message" name="message" placeholder="Tell me what's on your mind…"></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="contact-submit-btn">
+                        <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        Send Message
+                    </button>
+                    <p class="contact-reply-note">I typically reply within 1 to 2 days.</p>
+                </div>
+            </form>
+        </section>
     </main>
 
     <footer>
@@ -634,6 +696,7 @@ html.dark-mode .cert-cloudlex-dot{background:#4ADE80}
                 <a href="https://github.com/rushabhghule" target="_blank" rel="noopener" data-track="outbound_github">GitHub</a>
                 <a href="https://www.linkedin.com/in/rushabhghule" target="_blank" rel="noopener" data-track="outbound_linkedin">LinkedIn</a>
                 <a href="https://www.pinterest.com/rogersg17/" target="_blank" rel="noopener" data-track="outbound_pinterest">Pinterest</a>
+                <a href="#contact" data-track="contact_footer">Get in Touch</a>
             </div>
             <div class="footer-meta">
                 <p>Designed & built by Rushabh Ghule · © <span id="footerYear">2026</span></p>
